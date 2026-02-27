@@ -6,7 +6,7 @@ const userRoute = require("./routes/user.js");
 const commentsRoute = require("./routes/comments.js");
 
 app.use("/user", userRoute);
-app.use("/user", commentsRoute);
+app.use("/comments", commentsRoute);
 
 app.listen(PORT, () => {
   console.log("Server running");

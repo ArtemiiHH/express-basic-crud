@@ -1,5 +1,4 @@
-const express = require("express");
-const { Router } = express();
+const { Router } = require("express");
 const comments = Router();
 
 comments.get("/", (req, res) => {
@@ -17,3 +16,5 @@ comments.put("/", (req, res) => {
 comments.delete("/", (req, res) => {
   res.send({ data: "User deleted" });
 });
+
+module.exports = comments;

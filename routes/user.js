@@ -1,6 +1,4 @@
-const express = require("express");
-const { use } = require("react");
-const { Router } = express();
+const { Router } = require("express");
 const user = Router();
 
 user.get("/", (req, res) => {
